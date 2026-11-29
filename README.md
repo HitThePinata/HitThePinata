@@ -6,7 +6,7 @@ yess ; shelly ; [etc](https://en.pronouns.page/@vintageshelly)
 
 
 
-[ata](link) ✴︎ [strawpage (not available yet)](link) 
+[ata]([link](https://shell.atabook.org)) ✴︎ [strawpage (not available yet)](link) 
 
 
 
