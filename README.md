@@ -10,7 +10,7 @@ yess ; shelly ; [etc](https://en.pronouns.page/@vintageshelly)
 
 eng/fr
 
-[atabook](https://shell.atabook.org) ✴︎ [strawpage (not available yet)](https://youtu.be/tVlKLpxyCBY?si=XBYCjptGUwaBsUmp)) 
+[atabook](https://shell.atabook.org) ✴︎ [strawpage](yatt4.straw.page)) 
 
 
 
