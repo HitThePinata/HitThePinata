@@ -15,4 +15,3 @@ eng/fr
 
 
  plss befriend me im lonely as hell ♪⁠～⁠(⁠´⁠ε⁠｀⁠ ⁠)  
-also dont drag me in le average spawn drama ok? ok……
